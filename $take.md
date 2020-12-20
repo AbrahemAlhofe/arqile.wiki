@@ -1,4 +1,3 @@
-# $take
 `$take` provide you to specify a count of items to take
 
 ```javascript
