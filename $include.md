@@ -1,4 +1,3 @@
-## Overview
 `$include` provide you to include item to object, array or even string
 
 ```javascript
